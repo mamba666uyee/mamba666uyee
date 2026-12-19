@@ -16,6 +16,8 @@ I find and responsibly disclose real security issues, verify them with runtime p
 
 ## Recent private reports in Triage
 
+- [inflect](https://github.com/jaraco/inflect/security/advisories/GHSA-796m-wwg6-gp4r) — Moderate
+- [lets-plot](https://github.com/JetBrains/lets-plot/security/advisories/GHSA-h7jc-2gxf-qfh3) — Moderate
 - [python-gitlab](https://github.com/python-gitlab/python-gitlab/security/advisories/GHSA-vcxp-95q2-f74h) — High 7.4, reporter credit accepted
 - [sling](https://github.com/dghubble/sling/security/advisories/GHSA-x4jp-82x9-984h) — Moderate 4.8, reporter credit accepted
 - [yiisoft/html](https://github.com/yiisoft/html/security/advisories/GHSA-wpg7-fh4x-p657) — Moderate 4.2, reporter credit accepted
@@ -31,8 +33,8 @@ My social media accounts
 | Platform | Account |
 |---|---|
 | Discord | https://discord.com/users/1337990624531710084 |
-| GitHub 1 | https://github.com/bakayaroww |
-| GitHub 2 | https://github.com/mamba666uyee |
+| GitHub 1 | https://github.com/mamba666uyee |
+| GitHub 2 | https://github.com/bakayaroww |
 | Telegram | https://t.me/@Babybuzzh |
 | X | https://x.com/KardusZeus |
 | LinkedIn | https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452/ |
