@@ -31,8 +31,8 @@ My social media accounts
 | Platform | Account |
 |---|---|
 | Discord | https://discord.com/users/1337990624531710084 |
-| GitHub 1 | https://github.com/mamba666uyee |
-| GitHub 2 | https://github.com/bakayaroww |
+| GitHub 1 | https://github.com/bakayaroww |
+| GitHub 2 | https://github.com/mamba666uyee |
 | Telegram | https://t.me/@Babybuzzh |
 | X | https://x.com/KardusZeus |
 | LinkedIn | https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452/ |
