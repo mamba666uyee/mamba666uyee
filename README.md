@@ -2,13 +2,14 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
+Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account.
+
 I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
 - [gopass](https://github.com/gopasspw/gopass/security/advisories/GHSA-jrm9-fxx5-4p43) — published advisory, Moderate 5.7, patched in 1.18.0, reporter credit for mamba666uyee
 - [VisiData](https://github.com/saulpw/visidata/security/advisories/GHSA-2frg-94vp-97p8) — published advisory, Low 3.3, patched in 3.5.1, reporter credit accepted
-- [borg](https://github.com/borgbackup/borg/security/advisories/GHSA-7prr-6hmp-28r8) — reporter credit accepted in the maintainer draft advisory
 - [WIKINDX](https://sourceforge.net/projects/wikindx/) — maintainer confirmed credit as mamba666uyee in the release CHANGELOG
 - [Roundup](https://github.com/roundup-tracker/roundup) — maintainer confirmed credit for the EditCSVAction report in the release notes
 - [chezmoi](https://github.com/twpayne/chezmoi/pull/5339) — maintainer confirmed the archive path-traversal report as legit, fix in PR #5339
@@ -28,15 +29,13 @@ I find and responsibly disclose real security issues, verify them with runtime p
 
 ## Contact
 
-If my work helped you, you can support me here: https://github.com/sponsors/mamba666uyee
-
 My social media accounts
 
 | Platform | Account |
 |---|---|
 | Discord | https://discord.com/users/1337990624531710084 |
-| GitHub 1 | https://github.com/mamba666uyee |
-| GitHub 2 | https://github.com/bakayaroww |
+| GitHub (reporter credit) | https://github.com/bakayaroww |
+| GitHub (second account) | https://github.com/mamba666uyee |
 | Telegram | https://t.me/@Babybuzzh |
 | X | https://x.com/KardusZeus |
 | LinkedIn | https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452/ |
