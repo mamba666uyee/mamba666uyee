@@ -2,16 +2,17 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **13 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **14 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**13 credits** — reporter credit only, not paid bounties.
+**14 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| movary | Published, patched 0.84.2 | Moderate 4.3 | [GHSA-2fvh-962j-79qf](https://github.com/leepeuker/movary/security/advisories/GHSA-2fvh-962j-79qf) |
 | gopass | Patched 1.18.0 | Moderate 5.7 | [Advisory](https://github.com/gopasspw/gopass/security/advisories/GHSA-jrm9-fxx5-4p43) · [Release v1.16.0](https://github.com/gopasspw/gopass/releases/tag/v1.16.0) |
 | VisiData | Patched 3.5.1 | Low 3.3 | [Advisory](https://github.com/saulpw/visidata/security/advisories/GHSA-2frg-94vp-97p8) · [Project](https://github.com/saulpw/visidata) |
 | WIKINDX | CHANGELOG credit | Reporter credit as mamba666uyee | [CHANGELOG](https://sourceforge.net/p/wikindx/v5/ci/master/tree/CHANGELOG.md) · [Project](https://sourceforge.net/projects/wikindx/) |
