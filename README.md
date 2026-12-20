@@ -1,6 +1,6 @@
 # Nuryudi BREAKDOWN
 
-Web security researcher and WordPress/WooCommerce developer.
+WordPress/WooCommerce developer + security researcher, Indonesia, remote.
 
 Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account.
 
@@ -50,10 +50,10 @@ My social media accounts
 
 | Platform | Account |
 |---|---|
-| Discord | https://discord.com/users/1337990624531710084 |
-| GitHub (reporter credit) | https://github.com/bakayaroww |
-| GitHub (second account) | https://github.com/mamba666uyee |
-| Telegram | https://t.me/@Babybuzzh |
-| X | https://x.com/KardusZeus |
-| LinkedIn | https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452/ |
-| Instagram | https://www.instagram.com/nuryudiwebdev |
+| GitHub 1 | [bakayaroww](https://github.com/bakayaroww) |
+| GitHub 2 | [mamba666uyee](https://github.com/mamba666uyee) |
+| X | [KardusZeus](https://x.com/KardusZeus) |
+| Discord | [1273514676822478972](https://discord.com/users/1273514676822478972) |
+| Telegram | [KALENGBISICKUIT](https://t.me/KALENGBISICKUIT) |
+| LinkedIn | [nuryudi-breakdown-a7a22a452](https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452) |
+| Instagram | [nuryudiwebdev](https://www.instagram.com/nuryudiwebdev) |
