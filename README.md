@@ -28,6 +28,8 @@ I find and responsibly disclose real security issues, verify them with runtime p
 
 ## Contact
 
+If my work helped you, you can support me here: https://github.com/sponsors/mamba666uyee
+
 My social media accounts
 
 | Platform | Account |
