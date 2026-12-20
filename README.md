@@ -8,10 +8,14 @@ I find and responsibly disclose real security issues, verify them with runtime p
 
 ## Selected public evidence
 
+**13 accepted reporter credits** — reporter credit only, not paid bounties.
+
 | Credit | Credit | Credit | Credit |
 |---|---|---|---|
 | [gopass](https://github.com/gopasspw/gopass/releases/tag/v1.16.0) | [VisiData](https://github.com/saulpw/visidata) | [WIKINDX](https://sourceforge.net/p/wikindx/v5/ci/master/tree/CHANGELOG.md) | [Roundup](https://github.com/roundup-tracker/roundup) |
-| [chezmoi](https://github.com/twpayne/chezmoi) | [LuxCal](https://www.luxsoft.eu/) |  |  |
+| [chezmoi](https://github.com/twpayne/chezmoi) | [LuxCal](https://www.luxsoft.eu/) | [python-gitlab](https://github.com/python-gitlab/python-gitlab/security/advisories/GHSA-vcxp-95q2-f74h) | [sling](https://github.com/dghubble/sling/security/advisories/GHSA-x4jp-82x9-984h) |
+| [yiisoft/html](https://github.com/yiisoft/html/security/advisories/GHSA-wpg7-fh4x-p657) | [inkvoice](https://github.com/pigontech/inkvoice/security/advisories/GHSA-c9cv-522h-6m9h) | [inkvoice](https://github.com/pigontech/inkvoice/security/advisories/GHSA-8253-v6cv-28hg) | [ts-deepmerge](https://github.com/voodoocreation/ts-deepmerge/security/advisories/GHSA-9vq5-7cfr-83pj) |
+| [nodejs/undici](https://github.com/nodejs/undici/security/advisories/GHSA-fv2q-48vv-9w9p) |  |  |  |
 
 - [gopass](https://github.com/gopasspw/gopass/security/advisories/GHSA-jrm9-fxx5-4p43) — published advisory, Moderate 5.7, patched in 1.18.0, reporter credit for mamba666uyee
 - [VisiData](https://github.com/saulpw/visidata/security/advisories/GHSA-2frg-94vp-97p8) — published advisory, Low 3.3, patched in 3.5.1, reporter credit accepted
