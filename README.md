@@ -22,6 +22,18 @@ I find and responsibly disclose real security issues, verify them with runtime p
 
 ## Recent private reports in Triage
 
+| Report | Report | Report | Report |
+|---|---|---|---|
+| [inflect](https://github.com/jaraco/inflect/security/advisories/GHSA-796m-wwg6-gp4r) | [lets-plot](https://github.com/JetBrains/lets-plot/security/advisories/GHSA-h7jc-2gxf-qfh3) | [python-gitlab](https://github.com/python-gitlab/python-gitlab/security/advisories/GHSA-vcxp-95q2-f74h) | [sling](https://github.com/dghubble/sling/security/advisories/GHSA-x4jp-82x9-984h) |
+| [yiisoft/html](https://github.com/yiisoft/html/security/advisories/GHSA-wpg7-fh4x-p657) | [inkvoice](https://github.com/pigontech/inkvoice/security/advisories/GHSA-c9cv-522h-6m9h) | [inkvoice](https://github.com/pigontech/inkvoice/security/advisories/GHSA-8253-v6cv-28hg) | [ts-deepmerge](https://github.com/voodoocreation/ts-deepmerge/security/advisories/GHSA-9vq5-7cfr-83pj) |
+| [nodejs/undici](https://github.com/nodejs/undici/security/advisories/GHSA-fv2q-48vv-9w9p) | vega/altair | visgl/deck.gl | flask-authorize |
+| anyconfig | fastapi-sso | aiomcache | cachecontrol |
+| prance | atlassian-python-api | numcodecs | pyramid_multiauth |
+| django-revproxy | django-revproxy | django-prometheus | AuthorizeNet sdk-php |
+| tablesorter | [Caddy](https://github.com/caddyserver/caddy) | [smtp4dev](https://github.com/rnwood/smtp4dev) | [lazygit](https://github.com/jesseduffield/lazygit) |
+| [evcc](https://github.com/evcc-io/evcc) | [Manticore](https://github.com/manticoresoftware/manticoresearch) | [mihomo](https://github.com/MetaCubeX/mihomo) | [go-camo](https://github.com/cactus/go-camo) |
+| [Voila](https://github.com/voila-dashboards/voila) | [pyHanko](https://github.com/MatthiasValvekens/pyHanko) |  |  |
+
 - [inflect](https://github.com/jaraco/inflect/security/advisories/GHSA-796m-wwg6-gp4r) — Moderate
 - [lets-plot](https://github.com/JetBrains/lets-plot/security/advisories/GHSA-h7jc-2gxf-qfh3) — Moderate
 - [python-gitlab](https://github.com/python-gitlab/python-gitlab/security/advisories/GHSA-vcxp-95q2-f74h) — High 7.4, reporter credit accepted
