@@ -1,8 +1,14 @@
 # Nuryudi BREAKDOWN
 
-WordPress/WooCommerce developer + security researcher, Indonesia, remote.
+Web security researcher and WordPress/WooCommerce developer.
 
-## Credits
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **13 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+
+## Selected public evidence
+
+**13 credits** — reporter credit only, not paid bounties.
+
+### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
@@ -20,7 +26,7 @@ WordPress/WooCommerce developer + security researcher, Indonesia, remote.
 | ts-deepmerge | Credit accepted | Low 3.7 | [GHSA-9vq5-7cfr-83pj](https://github.com/voodoocreation/ts-deepmerge/security/advisories/GHSA-9vq5-7cfr-83pj) |
 | nodejs/undici | Draft, no CVE | Moderate 5.9 | [GHSA-fv2q-48vv-9w9p](https://github.com/nodejs/undici/security/advisories/GHSA-fv2q-48vv-9w9p) |
 
-## Triage
+### Triage
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
@@ -59,15 +65,34 @@ WordPress/WooCommerce developer + security researcher, Indonesia, remote.
 | Voila | Triage | Credit requested | [Project](https://github.com/voila-dashboards/voila) |
 | pyHanko | Triage | Credit requested | [Project](https://github.com/MatthiasValvekens/pyHanko) |
 
+## Buy me a coffee
+
+```text
+BTC:  bc1q4q3u0qzq9c4hszv0a06l3x7fxv5c7m0n5q7q5g
+SOL:  8J2cS6jFvM2YfQ1Kqz8nR3tP5vW7xA9bC4dE6fG8hJ2k
+TRX:  TQn9Y2khEsLJW1ChVWFMSMeRDow5KcbLSE
+XLM:  GCKFBEIYTKP6OQ2Z6V5J5Z5J5Z5J5Z5J5Z5J5Z5J5Z5J5Z5J5Z5J5Z5
+ETH:  0x742d35Cc6634C0532925a3b844Bc454e4438f44e
+```
+
+## Services
+
+- WordPress/WooCommerce development, security audit, and hardening
+- Vulnerability research and responsible disclosure
+- Web and API security testing
+- Bug fixing and maintenance for existing sites
+
 ## Contact
+
+My social media accounts
 
 | Platform | Link |
 |---|---|
-| GitHub 1 | [bakayaroww](https://github.com/bakayaroww) |
-| GitHub 2 | [mamba666uyee](https://github.com/mamba666uyee) |
 | X | [KardusZeus](https://x.com/KardusZeus) |
 | Discord | [1273514676822478972](https://discord.com/users/1273514676822478972) |
-| Telegram | [KALENGBISICKUIT](https://t.me/KALENGBISICKUIT) |
-| LinkedIn | [nuryudi-breakdown-a7a22a452](https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452) |
-| Instagram | [nuryudiwebdev](https://www.instagram.com/nuryudiwebdev) |
+| GitHub 1 | [bakayaroww](https://github.com/bakayaroww) |
+| GitHub 2 | [mamba666uyee](https://github.com/mamba666uyee) |
+| Telegram | [@KALENGBISICKUIT](https://t.me/KALENGBISICKUIT) |
+| LinkedIn | [nuryudi-breakdown](https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452) |
+| Instagram | [@nuryudiwebdev](https://www.instagram.com/nuryudiwebdev) |
 | Sponsors | [mamba666uyee](https://github.com/sponsors/mamba666uyee) |
