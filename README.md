@@ -57,6 +57,4 @@ My social media accounts
 | Telegram | [KALENGBISICKUIT](https://t.me/KALENGBISICKUIT) |
 | LinkedIn | [nuryudi-breakdown-a7a22a452](https://www.linkedin.com/in/nuryudi-breakdown-a7a22a452) |
 | Instagram | [nuryudiwebdev](https://www.instagram.com/nuryudiwebdev) |
-
-If my work helped you, you can support me here: https://github.com/sponsors/mamba666uyee
-
+| Sponsors | [mamba666uyee](https://github.com/sponsors/mamba666uyee) |
