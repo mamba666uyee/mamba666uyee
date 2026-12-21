@@ -2,16 +2,17 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **16 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **17 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**16 credits** — reporter credit only, not paid bounties.
+**17 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| cactus/go-camo | Published, patched v3.2 | Reporter credit | [GHSA-q6q9-rj2r-26r4](https://github.com/cactus/go-camo/security/advisories/GHSA-q6q9-rj2r-26r4) |
 | bits-and-blooms/bloom | Fixed v3.7.3, release-notes credit | Low | [Release v3.7.3](https://github.com/bits-and-blooms/bloom/releases/tag/v3.7.3) |
 | bits-and-blooms/bitset | Fixed v1.30.1, release-notes credit | Low | [Release v1.30.1](https://github.com/bits-and-blooms/bitset/releases/tag/v1.30.1) |
 | movary | Published, patched 0.84.2 | Moderate 4.3 | [GHSA-2fvh-962j-79qf](https://github.com/leepeuker/movary/security/advisories/GHSA-2fvh-962j-79qf) |
@@ -64,7 +65,6 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | evcc | Triage | Credit requested | [Project](https://github.com/evcc-io/evcc) |
 | Manticore | Triage | Credit requested | [Project](https://github.com/manticoresoftware/manticoresearch) |
 | mihomo | Triage | Credit requested | [Project](https://github.com/MetaCubeX/mihomo) |
-| go-camo | Triage | Credit requested | [Project](https://github.com/cactus/go-camo) |
 | Voila | Triage | Credit requested | [Project](https://github.com/voila-dashboards/voila) |
 | pyHanko | Triage | Credit requested | [Project](https://github.com/MatthiasValvekens/pyHanko) |
 
