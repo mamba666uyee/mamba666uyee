@@ -2,16 +2,18 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **14 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **16 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**14 credits** — reporter credit only, not paid bounties.
+**16 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| bits-and-blooms/bloom | Fixed v3.7.3, release-notes credit | Low | [Release v3.7.3](https://github.com/bits-and-blooms/bloom/releases/tag/v3.7.3) |
+| bits-and-blooms/bitset | Fixed v1.30.1, release-notes credit | Low | [Release v1.30.1](https://github.com/bits-and-blooms/bitset/releases/tag/v1.30.1) |
 | movary | Published, patched 0.84.2 | Moderate 4.3 | [GHSA-2fvh-962j-79qf](https://github.com/leepeuker/movary/security/advisories/GHSA-2fvh-962j-79qf) |
 | gopass | Patched 1.18.0 | Moderate 5.7 | [Advisory](https://github.com/gopasspw/gopass/security/advisories/GHSA-jrm9-fxx5-4p43) · [Release v1.16.0](https://github.com/gopasspw/gopass/releases/tag/v1.16.0) |
 | VisiData | Patched 3.5.1 | Low 3.3 | [Advisory](https://github.com/saulpw/visidata/security/advisories/GHSA-2frg-94vp-97p8) · [Project](https://github.com/saulpw/visidata) |
