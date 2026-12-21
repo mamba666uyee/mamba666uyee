@@ -2,16 +2,18 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **17 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **19 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**17 credits** — reporter credit only, not paid bounties.
+**19 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| fastify/fastify-compress | Closed, credit accepted | Low | [GHSA-pw8q-xfp5-6ggj](https://github.com/fastify/fastify-compress/security/advisories/GHSA-pw8q-xfp5-6ggj) |
+| brycx/pasetors | Closed, intended behavior, credit accepted | Moderate | [GHSA-38h8-m442-cq8c](https://github.com/brycx/pasetors/security/advisories/GHSA-38h8-m442-cq8c) |
 | cactus/go-camo | Published, patched v3.2 | Reporter credit | [GHSA-q6q9-rj2r-26r4](https://github.com/cactus/go-camo/security/advisories/GHSA-q6q9-rj2r-26r4) |
 | bits-and-blooms/bloom | Fixed v3.7.3, release-notes credit | Low | [Release v3.7.3](https://github.com/bits-and-blooms/bloom/releases/tag/v3.7.3) |
 | bits-and-blooms/bitset | Fixed v1.30.1, release-notes credit | Low | [Release v1.30.1](https://github.com/bits-and-blooms/bitset/releases/tag/v1.30.1) |
