@@ -2,16 +2,17 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **22 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **23 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**22 credits** — reporter credit only, not paid bounties.
+**23 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| coreruleset/coreruleset | Published, credit accepted | Critical 9.3 | [GHSA-xgw6-x86j-693f](https://github.com/coreruleset/coreruleset/security/advisories/GHSA-xgw6-x86j-693f) || rgrove/sanitize | Closed, credit accepted | Low | [GHSA-2fwg-rrg8-59q8](https://github.com/rgrove/sanitize/security/advisories/GHSA-2fwg-rrg8-59q8) |
 | rgrove/sanitize | Closed, credit accepted | Low | [GHSA-2fwg-rrg8-59q8](https://github.com/rgrove/sanitize/security/advisories/GHSA-2fwg-rrg8-59q8) |
 | vacanza/holidays | Closed, credit accepted | Low | [GHSA-4wm3-c9q2-cx84](https://github.com/vacanza/holidays/security/advisories/GHSA-4wm3-c9q2-cx84) |
 | django-import-export/django-import-export | Draft, fix merged, credit accepted | Low 3.7 | [GHSA-3xfc-h2wf-gp5p](https://github.com/django-import-export/django-import-export/security/advisories/GHSA-3xfc-h2wf-gp5p) |
