@@ -2,16 +2,17 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **25 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **26 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**25 credits** — reporter credit only, not paid bounties.
+**26 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| httptoolkit/mockttp | Published, patched 4.8.0, credit accepted | High 8.2 | [GHSA-4j8x-p568-3xqq](https://github.com/httptoolkit/mockttp/security/advisories/GHSA-4j8x-p568-3xqq) |
 | evcc-io/evcc | Draft, credit accepted | Moderate | [GHSA-82mr-x55f-8qjm](https://github.com/evcc-io/evcc/security/advisories/GHSA-82mr-x55f-8qjm) |
 | coreruleset/coreruleset | Published, credit accepted | Critical 9.3 | [GHSA-xgw6-x86j-693f](https://github.com/coreruleset/coreruleset/security/advisories/GHSA-xgw6-x86j-693f) || zarr-developers/numcodecs | Draft, credit accepted | Moderate | [GHSA-fh4v-v99r-xmc4](https://github.com/zarr-developers/numcodecs/security/advisories/GHSA-fh4v-v99r-xmc4) |
 | rgrove/sanitize | Closed, credit accepted | Low | [GHSA-2fwg-rrg8-59q8](https://github.com/rgrove/sanitize/security/advisories/GHSA-2fwg-rrg8-59q8) |
