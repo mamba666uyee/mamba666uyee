@@ -2,17 +2,18 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **23 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **24 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**23 credits** — reporter credit only, not paid bounties.
+**24 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
-| coreruleset/coreruleset | Published, credit accepted | Critical 9.3 | [GHSA-xgw6-x86j-693f](https://github.com/coreruleset/coreruleset/security/advisories/GHSA-xgw6-x86j-693f) || rgrove/sanitize | Closed, credit accepted | Low | [GHSA-2fwg-rrg8-59q8](https://github.com/rgrove/sanitize/security/advisories/GHSA-2fwg-rrg8-59q8) |
+| coreruleset/coreruleset | Published, credit accepted | Critical 9.3 | [GHSA-xgw6-x86j-693f](https://github.com/coreruleset/coreruleset/security/advisories/GHSA-xgw6-x86j-693f) || zarr-developers/numcodecs | Draft, credit accepted | Moderate | [GHSA-fh4v-v99r-xmc4](https://github.com/zarr-developers/numcodecs/security/advisories/GHSA-fh4v-v99r-xmc4) |
+| rgrove/sanitize | Closed, credit accepted | Low | [GHSA-2fwg-rrg8-59q8](https://github.com/rgrove/sanitize/security/advisories/GHSA-2fwg-rrg8-59q8) |
 | rgrove/sanitize | Closed, credit accepted | Low | [GHSA-2fwg-rrg8-59q8](https://github.com/rgrove/sanitize/security/advisories/GHSA-2fwg-rrg8-59q8) |
 | vacanza/holidays | Closed, credit accepted | Low | [GHSA-4wm3-c9q2-cx84](https://github.com/vacanza/holidays/security/advisories/GHSA-4wm3-c9q2-cx84) |
 | django-import-export/django-import-export | Draft, fix merged, credit accepted | Low 3.7 | [GHSA-3xfc-h2wf-gp5p](https://github.com/django-import-export/django-import-export/security/advisories/GHSA-3xfc-h2wf-gp5p) |
@@ -58,7 +59,6 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | cachecontrol | Triage | Low | GHSA-2cxv-2325-7859 |
 | prance | Triage | Moderate | GHSA-gjw3-qjm6-qmw9 |
 | atlassian-python-api | Triage | Moderate | GHSA-9fj6-8rrm-f7x4 |
-| numcodecs | Triage | Moderate | GHSA-fh4v-v99r-xmc4 |
 | pyramid_multiauth | Triage | High | GHSA-43pc-w66w-c296 |
 | django-revproxy | Triage | Moderate | GHSA-9hf9-pf5q-m4w3 |
 | django-revproxy | Triage | Moderate | GHSA-qjw8-jpgc-98w8 |
