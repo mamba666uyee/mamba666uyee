@@ -2,16 +2,17 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **24 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **25 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**24 credits** — reporter credit only, not paid bounties.
+**25 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| evcc-io/evcc | Draft, credit accepted | Moderate | [GHSA-82mr-x55f-8qjm](https://github.com/evcc-io/evcc/security/advisories/GHSA-82mr-x55f-8qjm) |
 | coreruleset/coreruleset | Published, credit accepted | Critical 9.3 | [GHSA-xgw6-x86j-693f](https://github.com/coreruleset/coreruleset/security/advisories/GHSA-xgw6-x86j-693f) || zarr-developers/numcodecs | Draft, credit accepted | Moderate | [GHSA-fh4v-v99r-xmc4](https://github.com/zarr-developers/numcodecs/security/advisories/GHSA-fh4v-v99r-xmc4) |
 | rgrove/sanitize | Closed, credit accepted | Low | [GHSA-2fwg-rrg8-59q8](https://github.com/rgrove/sanitize/security/advisories/GHSA-2fwg-rrg8-59q8) |
 | rgrove/sanitize | Closed, credit accepted | Low | [GHSA-2fwg-rrg8-59q8](https://github.com/rgrove/sanitize/security/advisories/GHSA-2fwg-rrg8-59q8) |
@@ -68,7 +69,6 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | Caddy | Triage | Credit requested | [Project](https://github.com/caddyserver/caddy) |
 | smtp4dev | Triage | Credit requested | [Project](https://github.com/rnwood/smtp4dev) |
 | lazygit | Triage | Credit requested | [Project](https://github.com/jesseduffield/lazygit) |
-| evcc | Triage | Credit requested | [Project](https://github.com/evcc-io/evcc) |
 | Manticore | Triage | Credit requested | [Project](https://github.com/manticoresoftware/manticoresearch) |
 | mihomo | Triage | Credit requested | [Project](https://github.com/MetaCubeX/mihomo) |
 | Voila | Triage | Credit requested | [Project](https://github.com/voila-dashboards/voila) |
