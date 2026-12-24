@@ -2,11 +2,11 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **26 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **27 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**26 credits** — reporter credit only, not paid bounties.
+**27 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
@@ -38,6 +38,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | inkvoice | Credit accepted | Low 3.1 | [GHSA-8253-v6cv-28hg](https://github.com/pigontech/inkvoice/security/advisories/GHSA-8253-v6cv-28hg) |
 | ts-deepmerge | Credit accepted | Low 3.7 | [GHSA-9vq5-7cfr-83pj](https://github.com/voodoocreation/ts-deepmerge/security/advisories/GHSA-9vq5-7cfr-83pj) |
 | nodejs/undici | Draft, no CVE | Moderate 5.9 | [GHSA-fv2q-48vv-9w9p](https://github.com/nodejs/undici/security/advisories/GHSA-fv2q-48vv-9w9p) |
+| Inventaire | Fixed v6.1.0, server changelog credit | High 7.5 | [CHANGELOG](https://codeberg.org/inventaire/inventaire/src/branch/main/CHANGELOG.md#6-1-0-2026-12-16) |
 
 ### Triage
 
