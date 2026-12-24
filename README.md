@@ -70,7 +70,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | Caddy | Triage | Credit requested | [Project](https://github.com/caddyserver/caddy) |
 | smtp4dev | Triage | Credit requested | [Project](https://github.com/rnwood/smtp4dev) |
 | lazygit | Triage | Credit requested | [Project](https://github.com/jesseduffield/lazygit) |
-| Manticore | Triage | Credit requested | [Project](https://github.com/manticoresoftware/manticoresearch) |
+| Manticore | Triage, credit accepted | Moderate | [GHSA-jgmx-q4fg-p6v6](https://github.com/manticoresoftware/manticoresearch/security/advisories/GHSA-jgmx-q4fg-p6v6) |
 | mihomo | Triage | Credit requested | [Project](https://github.com/MetaCubeX/mihomo) |
 | Voila | Triage | Credit requested | [Project](https://github.com/voila-dashboards/voila) |
 | pyHanko | Triage | Credit requested | [Project](https://github.com/MatthiasValvekens/pyHanko) |
