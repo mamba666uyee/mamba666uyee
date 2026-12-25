@@ -34,8 +34,8 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | python-gitlab | Credit accepted | High 7.4 | [GHSA-vcxp-95q2-f74h](https://github.com/python-gitlab/python-gitlab/security/advisories/GHSA-vcxp-95q2-f74h) |
 | sling | Credit accepted | Moderate 4.8 | [GHSA-x4jp-82x9-984h](https://github.com/dghubble/sling/security/advisories/GHSA-x4jp-82x9-984h) |
 | yiisoft/html | Draft, no CVE | Moderate 4.2 | [GHSA-wpg7-fh4x-p657](https://github.com/yiisoft/html/security/advisories/GHSA-wpg7-fh4x-p657) |
-| inkvoice | Credit accepted | Moderate 5.3 | [GHSA-c9cv-522h-6m9h](https://github.com/pigontech/inkvoice/security/advisories/GHSA-c9cv-522h-6m9h) |
-| inkvoice | Credit accepted | Low 3.1 | [GHSA-8253-v6cv-28hg](https://github.com/pigontech/inkvoice/security/advisories/GHSA-8253-v6cv-28hg) |
+| inkvoice | Published, patched v0.9.0, credit accepted | Moderate 5.3 | [GHSA-c9cv-522h-6m9h](https://github.com/pigontech/inkvoice/security/advisories/GHSA-c9cv-522h-6m9h) |
+| inkvoice | Published, patched v0.9.0, credit accepted | Low 3.1 | [GHSA-8253-v6cv-28hg](https://github.com/pigontech/inkvoice/security/advisories/GHSA-8253-v6cv-28hg) |
 | ts-deepmerge | Credit accepted | Low 3.7 | [GHSA-9vq5-7cfr-83pj](https://github.com/voodoocreation/ts-deepmerge/security/advisories/GHSA-9vq5-7cfr-83pj) |
 | nodejs/undici | Draft, no CVE | Moderate 5.9 | [GHSA-fv2q-48vv-9w9p](https://github.com/nodejs/undici/security/advisories/GHSA-fv2q-48vv-9w9p) |
 | Inventaire | Fixed v6.1.0, server changelog credit | High 7.5 | [CHANGELOG](https://codeberg.org/inventaire/inventaire/src/branch/main/CHANGELOG.md#6-1-0-2026-12-16) |
@@ -49,8 +49,6 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | python-gitlab | Triage | High 7.4 | [GHSA-vcxp-95q2-f74h](https://github.com/python-gitlab/python-gitlab/security/advisories/GHSA-vcxp-95q2-f74h) |
 | sling | Triage | Moderate 4.8 | [GHSA-x4jp-82x9-984h](https://github.com/dghubble/sling/security/advisories/GHSA-x4jp-82x9-984h) |
 | yiisoft/html | Triage, draft, no CVE | Moderate 4.2 | [GHSA-wpg7-fh4x-p657](https://github.com/yiisoft/html/security/advisories/GHSA-wpg7-fh4x-p657) |
-| inkvoice | Triage | Moderate 5.3 | [GHSA-c9cv-522h-6m9h](https://github.com/pigontech/inkvoice/security/advisories/GHSA-c9cv-522h-6m9h) |
-| inkvoice | Triage | Low 3.1 | [GHSA-8253-v6cv-28hg](https://github.com/pigontech/inkvoice/security/advisories/GHSA-8253-v6cv-28hg) |
 | ts-deepmerge | Triage | Low 3.7 | [GHSA-9vq5-7cfr-83pj](https://github.com/voodoocreation/ts-deepmerge/security/advisories/GHSA-9vq5-7cfr-83pj) |
 | nodejs/undici | Triage, draft, no CVE | Moderate 5.9 | [GHSA-fv2q-48vv-9w9p](https://github.com/nodejs/undici/security/advisories/GHSA-fv2q-48vv-9w9p) |
 | vega/altair | Triage | Moderate | GHSA-rxx7-9crh-vfc6 |
