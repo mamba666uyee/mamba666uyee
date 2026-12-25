@@ -2,11 +2,11 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **27 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **28 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**27 credits** — reporter credit only, not paid bounties.
+**28 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
@@ -72,6 +72,7 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | smtp4dev | Triage | Credit requested | [Project](https://github.com/rnwood/smtp4dev) |
 | lazygit | Triage | Credit requested | [Project](https://github.com/jesseduffield/lazygit) |
 | Manticore | Triage, credit accepted | Moderate | [GHSA-jgmx-q4fg-p6v6](https://github.com/manticoresoftware/manticoresearch/security/advisories/GHSA-jgmx-q4fg-p6v6) |
+| PHPOffice/PhpSpreadsheet | Triage, credit accepted | Moderate 5.3 | [GHSA-rhv6-mpqq-63hv](https://github.com/PHPOffice/PhpSpreadsheet/security/advisories/GHSA-rhv6-mpqq-63hv) |
 | mihomo | Triage | Credit requested | [Project](https://github.com/MetaCubeX/mihomo) |
 | Voila | Triage | Credit requested | [Project](https://github.com/voila-dashboards/voila) |
 | pyHanko | Triage | Credit requested | [Project](https://github.com/MatthiasValvekens/pyHanko) |
