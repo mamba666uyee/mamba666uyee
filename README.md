@@ -2,16 +2,17 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **29 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **30 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**29 credits** — reporter credit only, not paid bounties.
+**30 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| cthackers/adm-zip | Closed, duplicate of GHSA-w2jm-q3pg-mqhp, fixed 0.6.2 and 0.7.0, credit accepted | Low | [GHSA-xv9f-6wcp-84pv](https://github.com/cthackers/adm-zip/security/advisories/GHSA-xv9f-6wcp-84pv) |
 | copier-org/copier | Draft, credit accepted | Moderate | [GHSA-4vrp-xj9w-w7vh](https://github.com/copier-org/copier/security/advisories/GHSA-4vrp-xj9w-w7vh) |
 | httptoolkit/mockttp | Published, patched 4.8.0, credit accepted | High 8.2 | [GHSA-4j8x-p568-3xqq](https://github.com/httptoolkit/mockttp/security/advisories/GHSA-4j8x-p568-3xqq) |
 | evcc-io/evcc | Draft, credit accepted | Moderate | [GHSA-82mr-x55f-8qjm](https://github.com/evcc-io/evcc/security/advisories/GHSA-82mr-x55f-8qjm) |
