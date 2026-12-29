@@ -2,16 +2,17 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **30 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **31 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**30 credits** — reporter credit only, not paid bounties.
+**31 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| tomasvotava/fastapi-sso | Published, patched 0.24.0, credit accepted | Low 2.3 | [GHSA-r89r-f544-9jm3](https://github.com/tomasvotava/fastapi-sso/security/advisories/GHSA-r89r-f544-9jm3) || 
 | cthackers/adm-zip | Closed, duplicate of GHSA-w2jm-q3pg-mqhp, fixed 0.6.2 and 0.7.0, credit accepted | Low | [GHSA-xv9f-6wcp-84pv](https://github.com/cthackers/adm-zip/security/advisories/GHSA-xv9f-6wcp-84pv) |
 | copier-org/copier | Draft, credit accepted | Moderate | [GHSA-4vrp-xj9w-w7vh](https://github.com/copier-org/copier/security/advisories/GHSA-4vrp-xj9w-w7vh) |
 | httptoolkit/mockttp | Published, patched 4.8.0, credit accepted | High 8.2 | [GHSA-4j8x-p568-3xqq](https://github.com/httptoolkit/mockttp/security/advisories/GHSA-4j8x-p568-3xqq) |
@@ -57,7 +58,6 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | visgl/deck.gl | Triage | Moderate | GHSA-w2qr-45h2-v94v |
 | flask-authorize | Triage | Moderate | GHSA-p753-wj6c-vm3p |
 | anyconfig | Triage | Moderate | GHSA-5xm4-fhrp-6qmf |
-| fastapi-sso | Triage | Low | GHSA-r89r-f544-9jm3 |
 | aiomcache | Triage | Moderate | GHSA-vxg8-chfr-h8c5 |
 | cachecontrol | Triage | Low | GHSA-2cxv-2325-7859 |
 | prance | Triage | Moderate | GHSA-gjw3-qjm6-qmw9 |
