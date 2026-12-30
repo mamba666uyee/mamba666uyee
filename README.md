@@ -2,16 +2,17 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **31 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **32 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**31 credits** — reporter credit only, not paid bounties.
+**32 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| neo-project/neo | Closed, already known, credit accepted | Moderate | [GHSA-6h6x-g6w5-9p7f](https://github.com/neo-project/neo/security/advisories/GHSA-6h6x-g6w5-9p7f) |
 | tomasvotava/fastapi-sso | Published, patched 0.24.0, credit accepted | Low 2.3 | [GHSA-r89r-f544-9jm3](https://github.com/tomasvotava/fastapi-sso/security/advisories/GHSA-r89r-f544-9jm3) || 
 | cthackers/adm-zip | Closed, duplicate of GHSA-w2jm-q3pg-mqhp, fixed 0.6.2 and 0.7.0, credit accepted | Low | [GHSA-xv9f-6wcp-84pv](https://github.com/cthackers/adm-zip/security/advisories/GHSA-xv9f-6wcp-84pv) |
 | copier-org/copier | Draft, credit accepted | Moderate | [GHSA-4vrp-xj9w-w7vh](https://github.com/copier-org/copier/security/advisories/GHSA-4vrp-xj9w-w7vh) |
