@@ -2,16 +2,17 @@
 
 Web security researcher and WordPress/WooCommerce developer.
 
-I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **55 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
+I find and responsibly disclose real security issues, verify them with runtime proof-of-concept tests, and help maintainers fix them. I have **56 listed credits** below. Reporter credit: Nuryudi BREAKDOWN (bakayaroww). mamba666uyee is my second account. All credits below are reporter credit only, not paid bounties.
 
 ## Selected public evidence
 
-**55 credits** — reporter credit only, not paid bounties.
+**56 credits** — reporter credit only, not paid bounties.
 
 ### Credits
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| enchant97/hasty-paste | Published, patched 2.5.2, credit accepted | Moderate 6.4 | [GHSA-x9gj-h74v-m368](https://github.com/enchant97/hasty-paste/security/advisories/GHSA-x9gj-h74v-m368) |
 | MatthiasValvekens/pyHanko | Published, patched 0.38.3, credit accepted | Moderate 5.9 | [GHSA-9259-6r6q-9p7w](https://github.com/MatthiasValvekens/pyHanko/security/advisories/GHSA-9259-6r6q-9p7w) |
 | django-commons/django-revproxy | Closed, credit accepted | Moderate | [GHSA-qjw8-jpgc-98w8](https://github.com/django-commons/django-revproxy/security/advisories/GHSA-qjw8-jpgc-98w8) | 
 | manticoresoftware/manticoresearch | Draft, credit accepted | High | [GHSA-jgmx-q4fg-p6v6](https://github.com/manticoresoftware/manticoresearch/security/advisories/GHSA-jgmx-q4fg-p6v6) | 
