@@ -12,6 +12,8 @@ I find and responsibly disclose real security issues, verify them with runtime p
 
 | Project | Status | Severity/Credit | Link |
 |---|---|---|---|
+| MatthiasValvekens/pyHanko | Published, patched 0.38.3, credit accepted | Moderate 5.9 | [GHSA-9259-6r6q-9p7w](https://github.com/MatthiasValvekens/pyHanko/security/advisories/GHSA-9259-6r6q-9p7w) |
+| django-commons/django-revproxy | Draft, patched 0.14.1, credit accepted | Moderate 6.8 | [GHSA-9hf9-pf5q-m4w3](https://github.com/django-commons/django-revproxy/security/advisories/GHSA-9hf9-pf5q-m4w3) |
 | neo-project/neo | Closed, already known, credit accepted | Moderate | [GHSA-6h6x-g6w5-9p7f](https://github.com/neo-project/neo/security/advisories/GHSA-6h6x-g6w5-9p7f) |
 | tomasvotava/fastapi-sso | Published, patched 0.24.0, credit accepted | Low 2.3 | [GHSA-r89r-f544-9jm3](https://github.com/tomasvotava/fastapi-sso/security/advisories/GHSA-r89r-f544-9jm3) || 
 | cthackers/adm-zip | Closed, duplicate of GHSA-w2jm-q3pg-mqhp, fixed 0.6.2 and 0.7.0, credit accepted | Low | [GHSA-xv9f-6wcp-84pv](https://github.com/cthackers/adm-zip/security/advisories/GHSA-xv9f-6wcp-84pv) |
@@ -64,7 +66,6 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | prance | Triage | Moderate | GHSA-gjw3-qjm6-qmw9 |
 | atlassian-python-api | Triage | Moderate | GHSA-9fj6-8rrm-f7x4 |
 | pyramid_multiauth | Triage | High | GHSA-43pc-w66w-c296 |
-| django-revproxy | Triage | Moderate | GHSA-9hf9-pf5q-m4w3 |
 | django-revproxy | Triage | Moderate | GHSA-qjw8-jpgc-98w8 |
 | django-prometheus | Triage | Low | GHSA-r4w5-5j3w-w38p |
 | AuthorizeNet sdk-php | Triage | Moderate | GHSA-qh3q-36r5-qf9q |
@@ -76,7 +77,6 @@ I find and responsibly disclose real security issues, verify them with runtime p
 | PHPOffice/PhpSpreadsheet | Triage, credit accepted | Moderate 5.3 | [GHSA-rhv6-mpqq-63hv](https://github.com/PHPOffice/PhpSpreadsheet/security/advisories/GHSA-rhv6-mpqq-63hv) |
 | mihomo | Triage | Credit requested | [Project](https://github.com/MetaCubeX/mihomo) |
 | Voila | Triage | Credit requested | [Project](https://github.com/voila-dashboards/voila) |
-| pyHanko | Triage | Credit requested | [Project](https://github.com/MatthiasValvekens/pyHanko) |
 
 ## Buy me a coffee
 
